@@ -78,16 +78,22 @@ scanner, scanner_tag = (
     verify(scanner_manifest.name, 'Camera and OCR have not been verified on a physical Android device.')
     if scanner_manifest.exists() else (False, 'mxge-scanner-v0.1.0-beta.1')
 )
+premium_manifest = ROOT / 'docs' / 'premium-release-manifest.json'
+premium, premium_tag = (
+    verify(premium_manifest.name, 'MXGE Premium is an experimental beta checked on one phone only.')
+    if premium_manifest.exists() else (False, 'mxge-premium-v0.1.0-beta.1')
+)
 script = ROOT / 'site/app.js'
 text = script.read_text(encoding='utf-8')
 for name, available, tag in [
     ('release', player, player_tag),
     ('companionRelease', companion, companion_tag),
     ('scannerRelease', scanner, scanner_tag),
+    ('premiumRelease', premium, premium_tag),
 ]:
     text, count = re.subn(r'const ' + name + r' = \{[^;]+\};',
         f"const {name} = {{ published: {str(available).lower()}, tag: '{tag}' }};", text, count=1)
     if count != 1:
         raise SystemExit('Missing release availability declaration')
 script.write_text(text, encoding='utf-8')
-print('Verified downloads:', {'player': player, 'companion': companion, 'scanner': scanner})
+print('Verified downloads:', {'player': player, 'companion': companion, 'scanner': scanner, 'premium': premium})

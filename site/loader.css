@@ -1,2 +1,18 @@
-/* Loader uses black, off-white and one copper detail. Original artwork and controls. */
-#loader .app-identity p{color:#ff9b70}
+/* Premium: black and white, the same as the app. */
+#premium{background:var(--ink)}
+#premium .app-identity p,#premium .pill{color:var(--text)}
+#premium .pill{border-color:#444}
+
+.premium-hero{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:center;margin-top:32px;padding:48px;background:#000;border:1px solid #2e2e2e;border-radius:28px}
+.premium-mark{display:flex;align-items:center;gap:16px;margin-bottom:16px}.premium-mark img{border-radius:18px}.premium-mark .pill{color:#ededed;border-color:#444}
+.premium-title{font:800 clamp(34px,4.6vw,56px)/1.2 Manrope,sans-serif;letter-spacing:-2px;margin-bottom:8px;text-align:start}
+.premium-line{font-size:20px;color:#ededed;margin-bottom:12px}
+.premium-copy .intro{color:#a3a3a3;margin-bottom:24px}.premium-copy .source-list{margin-top:16px}
+.player-preview{justify-self:center;width:100%;max-width:300px;padding:20px;background:#121212;border-radius:24px;text-align:center}
+.preview-art{aspect-ratio:1;border-radius:18px;margin-bottom:16px;background:linear-gradient(145deg,#5a5a5a,#262626 55%,#121212);display:grid;place-items:center}
+.preview-art svg{width:62%;fill:none;stroke:#ededed;stroke-width:1.5;opacity:.85}.preview-art .dot{fill:#ededed;stroke:none}
+.player-preview strong{display:block;font-size:16px}.player-preview small{color:#a3a3a3;font-size:12px}
+.preview-wave{width:100%;margin-block:14px;direction:ltr}.preview-wave path{fill:none;stroke-width:3;stroke-linecap:round}.preview-wave .played{stroke:#ededed}.preview-wave .rest{stroke:#2e2e2e}.preview-wave circle{fill:#ededed}
+.preview-controls{display:flex;justify-content:center;align-items:center;gap:28px}.preview-controls svg{width:28px;fill:#ededed}.preview-controls .play{display:grid;place-items:center;width:56px;height:56px;border-radius:20px;background:#fff}.preview-controls .play svg{fill:#000}
+.player-preview .preview-caption{margin:14px 0 0;color:#7c7c7c}
+@media(max-width:620px){.premium-hero{grid-template-columns:1fr;gap:28px;padding:28px 20px;margin-top:20px}.premium-line{font-size:17px}.premium-copy .hero-actions{gap:4px}.premium-copy .hero-actions>.button{flex-basis:100%;justify-content:center}}
