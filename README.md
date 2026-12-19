@@ -1,10 +1,12 @@
-# MXGE Player, MXGE Loader, MXGE Scanner & MXGE Premium — downloads
+# MXGE Player, MXGE Loader, MXGE Scanner, MXGE Premium & MXGE Control — downloads
 
 صفحة تحميل MXGE Player الأوفلاين، وMXGE Loader المستقل للبحث وتنزيل الصوت والفيديو من الروابط العامة المدعومة، وMXGE Scanner لمسح المستندات أوفلاين، بدون إعلانات داخل التطبيق.
 
 https://mxge25.github.io/music-mxge/
 
 MXGE Premium 0.2.2-beta.1 plays online search results and the music already on the phone, with synced lyrics and shareable lyric cards, radio, playlists, offline saves and in-app update offers. Its source is private; only the app files are published. **MXGE Premium is an experimental beta checked on one phone only.** Online audio comes from YouTube for personal use; it may be against that service's terms and can stop working.
+
+MXGE Control 1.0.0 turns an Android 9+ phone into a trackpad, air mouse, keyboard, media remote and shortcut deck for a computer, over Wi-Fi, a USB cable or Bluetooth with its small Windows program, or directly over Bluetooth on phones that support it. Both check this page for updates. Its source is private; only the app files are published. **The Windows program is not code-signed.** It has not been independently audited.
 
 Android 8+; ARM64 and ARMv7. Player source remains PRIVATE. This public Git tree contains website and distribution metadata only. The separately authorized GPL companion integration source is supplied as a companion-only Release source ZIP; it contains no player source or signing material.
 

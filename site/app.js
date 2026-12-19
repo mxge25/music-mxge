@@ -3,6 +3,7 @@ const release = { published: true, tag: 'v1.0.0-beta.1-build.10' };
 const companionRelease = { published: true, tag: 'mxge-loader-v0.8.1-beta.1' };
 const scannerRelease = { published: true, tag: 'mxge-scanner-v0.2.0-beta.1' };
 const premiumRelease = { published: true, tag: 'mxge-premium-v0.2.2-beta.1' };
+const controlRelease = { published: false, tag: 'mxge-control-v1.0.0' };
 let language = 'ar';
 let toastTimer;
 const languageButton = document.querySelector('#language');
@@ -30,7 +31,8 @@ document.querySelector('#release-status').hidden = release.published;
 document.querySelector('#companion-status').hidden = companionRelease.published;
 document.querySelector('#scanner-status').hidden = scannerRelease.published;
 for (const element of document.querySelectorAll('[data-status="premium"]')) element.hidden = premiumRelease.published;
-const releases = { player: release, companion: companionRelease, scanner: scannerRelease, premium: premiumRelease };
+for (const element of document.querySelectorAll('[data-status="control"]')) element.hidden = controlRelease.published;
+const releases = { player: release, companion: companionRelease, scanner: scannerRelease, premium: premiumRelease, control: controlRelease };
 for (const link of document.querySelectorAll('[data-asset]')) {
   const available = releases[link.dataset.release || 'player']?.published === true;
   if (!available) link.setAttribute('aria-disabled', 'true');

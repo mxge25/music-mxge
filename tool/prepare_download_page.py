@@ -18,7 +18,7 @@ REPOSITORY = os.environ.get('GH_REPO', 'mxge25/music-mxge')
 if REPOSITORY != 'mxge25/music-mxge':
     raise SystemExit('Unexpected release repository')
 
-def verify(filename, warning):
+def verify(filename, warning, prerelease=True):
     manifest = json.loads((ROOT / 'docs' / filename).read_text(encoding='utf-8-sig'))
     tag = manifest['releaseTag']
     if shutil.which('gh'):
@@ -37,7 +37,7 @@ def verify(filename, warning):
         if proc.returncode != 0 or 'Not Found' in proc.stdout:
             return False, tag
         release = json.loads(proc.stdout)
-    if release.get('draft') is not False or release.get('prerelease') is not True:
+    if release.get('draft') is not False or release.get('prerelease') is not prerelease:
         return False, tag
     if warning not in (release.get('body') or ''):
         raise SystemExit('Required experimental validation warning is missing')
@@ -83,6 +83,11 @@ premium, premium_tag = (
     verify(premium_manifest.name, 'MXGE Premium is an experimental beta checked on one phone only.')
     if premium_manifest.exists() else (False, 'mxge-premium-v0.1.0-beta.1')
 )
+control_manifest = ROOT / 'docs' / 'control-release-manifest.json'
+control, control_tag = (
+    verify(control_manifest.name, 'The Windows program is not code-signed.', prerelease=False)
+    if control_manifest.exists() else (False, 'mxge-control-v1.0.0')
+)
 script = ROOT / 'site/app.js'
 text = script.read_text(encoding='utf-8')
 for name, available, tag in [
@@ -90,10 +95,11 @@ for name, available, tag in [
     ('companionRelease', companion, companion_tag),
     ('scannerRelease', scanner, scanner_tag),
     ('premiumRelease', premium, premium_tag),
+    ('controlRelease', control, control_tag),
 ]:
     text, count = re.subn(r'const ' + name + r' = \{[^;]+\};',
         f"const {name} = {{ published: {str(available).lower()}, tag: '{tag}' }};", text, count=1)
     if count != 1:
         raise SystemExit('Missing release availability declaration')
 script.write_text(text, encoding='utf-8')
-print('Verified downloads:', {'player': player, 'companion': companion, 'scanner': scanner, 'premium': premium})
+print('Verified downloads:', {'player': player, 'companion': companion, 'scanner': scanner, 'premium': premium, 'control': control})

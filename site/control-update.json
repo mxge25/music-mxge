@@ -1,0 +1,29 @@
+{
+    "versionCode":  3,
+    "versionName":  "1.0.0",
+    "notes":  {
+                  "ar":  "أول إصدار نهائي: أربع طرق اتصال، وتحديث من جوه التطبيق.",
+                  "en":  "First final release: four ways to connect, and updates from inside the app."
+              },
+    "apks":  {
+                 "arm64-v8a":  {
+                                   "versionCode":  2003,
+                                   "url":  "https://github.com/mxge25/music-mxge/releases/download/mxge-control-v1.0.0/MXGE-Control-1.0.0-arm64-v8a.apk",
+                                   "sha256":  "fa4993d19992d8dbf3c16af4c8511361888d785639a168e1c2f487bf48be8180",
+                                   "bytes":  21672130
+                               },
+                 "armeabi-v7a":  {
+                                     "versionCode":  1003,
+                                     "url":  "https://github.com/mxge25/music-mxge/releases/download/mxge-control-v1.0.0/MXGE-Control-1.0.0-armeabi-v7a.apk",
+                                     "sha256":  "f34120fb4fc613a5a157f6c5c69daa0291b9191e80536690584754f73ada6776",
+                                     "bytes":  19280072
+                                 }
+             },
+    "desktop":  {
+                    "version":  "1.0.0",
+                    "url":  "https://github.com/mxge25/music-mxge/releases/download/mxge-control-v1.0.0/MXGE-Control-Desktop.exe",
+                    "sha256":  "afb326f0f7f65bdb66be690e96bc0e0f74d303f798ef730ee2b5b4db0a2366dc",
+                    "bytes":  70656,
+                    "signature":  "iNyahhL6sxHgV0FjU1qWimyZVhekfhrg0hSw5MiQTPxuGKD7DS0jKal4DjeL9iRhVxq3UMdqsY+Z46vvRYoaQ02cFMSLma+J/2ZJLaMua9/EJ0xHaA3eKnUKvbzZFS2E1p6ASN5q7v1ynZn07NnoHDgr2E5sSzW4mdYc22tRx4RiwVJFKSNFB0xXaiq0D7NYJfg4ndNvcawZJv+jyjQ69Xt2F0xZZmq0hkjyfR5q6A76JeaUuTR+vp4VSSMhgpW8Bq9iLuu2sFOXmxKpYmeW0zfedqrjU+RWkJw8kL1QIXmg0UU0Pm1mUybNKJUbf1rV9XGvevYyD0E6+K7Gf4/NS2P4KUspfbwxJ7mnOy4MnoSeKK01zOjwvqdjP+qVREMFOgP3beeTN4pL6m0bzFlGy9GmVVRqqOOm/TegwsKzbUkPKPYhowOfavN3RpRwMkEn5WY9SiQtnWfwnUoljnmcBZ5zeV7ttYM4UutkPuG9/ELpsEi2ZQAHbtCBmVcjsnBLJxDXUgCq44sHyl46O5wQQJXNJZbmDjz+29rRfgrqZjsCJwCKktl7QbfjvdnJ97k6A61yHFuTBMnynoJ4I6vMeAccwNtUq8Q3hyG2034caPu3VAhUNmxAUehOr/4CGMkUsqzDlwZqx83emL50UX13c3VAs3lvq7/iHDqlHUb8B2s="
+                }
+}
