@@ -2,7 +2,7 @@
 const release = { published: true, tag: 'v1.0.0-beta.1-build.10' };
 const companionRelease = { published: true, tag: 'mxge-loader-v0.8.1-beta.1' };
 const scannerRelease = { published: true, tag: 'mxge-scanner-v0.2.0-beta.1' };
-const premiumRelease = { published: true, tag: 'mxge-premium-v0.2.1-beta.1' };
+const premiumRelease = { published: true, tag: 'mxge-premium-v0.2.2-beta.1' };
 let language = 'ar';
 let toastTimer;
 const languageButton = document.querySelector('#language');

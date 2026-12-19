@@ -1,25 +1,25 @@
 {
-  "versionCode": 3,
-  "versionName": "0.2.1-beta.1",
+  "versionCode": 4,
+  "versionName": "0.2.2-beta.1",
   "minSdk": 26,
   "notes": {
-    "ar": "لو البحث فشل، السبب بقى بيظهر تحت الرسالة.",
-    "en": "When a search fails, the reason now shows under the message."
+    "ar": "إصلاح فشل البحث على أندرويد الجديد.",
+    "en": "Fixes search failing on newer Android."
   },
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/mxge25/music-mxge/releases/download/mxge-premium-v0.2.1-beta.1/MXGE-Premium-0.2.1-beta.1-arm64-v8a.apk",
-      "sha256": "0c1ea16aef8ab13f923ba07b57f7318d23af5e506cdd5f0a65069ac855fb9d07",
+      "url": "https://github.com/mxge25/music-mxge/releases/download/mxge-premium-v0.2.2-beta.1/MXGE-Premium-0.2.2-beta.1-arm64-v8a.apk",
+      "sha256": "39d855d4d166b7c97461ee722e20048a1fca5b6b29618055e46068983872d9f3",
       "bytes": 20088933
     },
     "armeabi-v7a": {
-      "url": "https://github.com/mxge25/music-mxge/releases/download/mxge-premium-v0.2.1-beta.1/MXGE-Premium-0.2.1-beta.1-armeabi-v7a.apk",
-      "sha256": "36b2a76390fce3adfdf7d53ff80206e83cc87d0e2eb46a5dac387b5753fec0fa",
+      "url": "https://github.com/mxge25/music-mxge/releases/download/mxge-premium-v0.2.2-beta.1/MXGE-Premium-0.2.2-beta.1-armeabi-v7a.apk",
+      "sha256": "3a6e800fa302e1fea149b2ced3ada6d46da5614df55a75960cf45cd3b50358c1",
       "bytes": 19503225
     },
     "universal": {
-      "url": "https://github.com/mxge25/music-mxge/releases/download/mxge-premium-v0.2.1-beta.1/MXGE-Premium-0.2.1-beta.1-universal.apk",
-      "sha256": "520136d37994e52e6517828bc41ade363369ceeb54b2d0810019d4727f06f676",
+      "url": "https://github.com/mxge25/music-mxge/releases/download/mxge-premium-v0.2.2-beta.1/MXGE-Premium-0.2.2-beta.1-universal.apk",
+      "sha256": "8dfc3822a52cabbb7dbac2d07b0e71fbc32981137a5f4294a8d2855fcaa87069",
       "bytes": 23845777
     }
   }

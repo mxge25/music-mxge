@@ -1,28 +1,28 @@
 {
   "app": "MXGE Premium",
   "applicationId": "io.github.mxge25.premium",
-  "versionName": "0.2.1-beta.1",
-  "baseVersionCode": 3,
-  "releaseTag": "mxge-premium-v0.2.1-beta.1",
+  "versionName": "0.2.2-beta.1",
+  "baseVersionCode": 4,
+  "releaseTag": "mxge-premium-v0.2.2-beta.1",
   "minSdk": 26,
   "artifacts": [
     {
       "abi": "arm64-v8a",
       "bytes": 20088933,
-      "sha256": "0c1ea16aef8ab13f923ba07b57f7318d23af5e506cdd5f0a65069ac855fb9d07",
-      "file": "MXGE-Premium-0.2.1-beta.1-arm64-v8a.apk"
+      "sha256": "39d855d4d166b7c97461ee722e20048a1fca5b6b29618055e46068983872d9f3",
+      "file": "MXGE-Premium-0.2.2-beta.1-arm64-v8a.apk"
     },
     {
       "abi": "armeabi-v7a",
       "bytes": 19503225,
-      "sha256": "36b2a76390fce3adfdf7d53ff80206e83cc87d0e2eb46a5dac387b5753fec0fa",
-      "file": "MXGE-Premium-0.2.1-beta.1-armeabi-v7a.apk"
+      "sha256": "3a6e800fa302e1fea149b2ced3ada6d46da5614df55a75960cf45cd3b50358c1",
+      "file": "MXGE-Premium-0.2.2-beta.1-armeabi-v7a.apk"
     },
     {
       "abi": "universal",
       "bytes": 23845777,
-      "sha256": "520136d37994e52e6517828bc41ade363369ceeb54b2d0810019d4727f06f676",
-      "file": "MXGE-Premium-0.2.1-beta.1-universal.apk"
+      "sha256": "8dfc3822a52cabbb7dbac2d07b0e71fbc32981137a5f4294a8d2855fcaa87069",
+      "file": "MXGE-Premium-0.2.2-beta.1-universal.apk"
     }
   ],
   "certificateSha256": "bf5d3ac039976e63072e11a5ac13ea41a30dfc35c37fdc480688fb295ec6b4ca",
