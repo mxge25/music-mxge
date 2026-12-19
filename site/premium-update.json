@@ -1,25 +1,25 @@
 {
-  "versionCode": 2,
-  "versionName": "0.2.0-beta.1",
+  "versionCode": 3,
+  "versionName": "0.2.1-beta.1",
   "minSdk": 26,
   "notes": {
-    "ar": "تشغيل فوري، كلمات متزامنة وكارت لمشاركتها، راديو، صفحات الفنانين والألبومات، إكوالايزر، ويدجت.",
-    "en": "Instant playback, synced lyrics with shareable cards, radio, artist and album pages, equalizer, widget."
+    "ar": "لو البحث فشل، السبب بقى بيظهر تحت الرسالة.",
+    "en": "When a search fails, the reason now shows under the message."
   },
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/mxge25/music-mxge/releases/download/mxge-premium-v0.2.0-beta.1/MXGE-Premium-0.2.0-beta.1-arm64-v8a.apk",
-      "sha256": "f9380d5cf781a32ea9f36dfd85533318a3507df2e9b902c31338e5f67176efc9",
+      "url": "https://github.com/mxge25/music-mxge/releases/download/mxge-premium-v0.2.1-beta.1/MXGE-Premium-0.2.1-beta.1-arm64-v8a.apk",
+      "sha256": "0c1ea16aef8ab13f923ba07b57f7318d23af5e506cdd5f0a65069ac855fb9d07",
       "bytes": 20088933
     },
     "armeabi-v7a": {
-      "url": "https://github.com/mxge25/music-mxge/releases/download/mxge-premium-v0.2.0-beta.1/MXGE-Premium-0.2.0-beta.1-armeabi-v7a.apk",
-      "sha256": "e7acf2e1645606e549110b918215be703d527991f46adf4aa5de7d53fdca6d88",
+      "url": "https://github.com/mxge25/music-mxge/releases/download/mxge-premium-v0.2.1-beta.1/MXGE-Premium-0.2.1-beta.1-armeabi-v7a.apk",
+      "sha256": "36b2a76390fce3adfdf7d53ff80206e83cc87d0e2eb46a5dac387b5753fec0fa",
       "bytes": 19503225
     },
     "universal": {
-      "url": "https://github.com/mxge25/music-mxge/releases/download/mxge-premium-v0.2.0-beta.1/MXGE-Premium-0.2.0-beta.1-universal.apk",
-      "sha256": "ed6196783a125d79d30a019f32f82a85b942d42bda849c6aa1ac7a72fb20c351",
+      "url": "https://github.com/mxge25/music-mxge/releases/download/mxge-premium-v0.2.1-beta.1/MXGE-Premium-0.2.1-beta.1-universal.apk",
+      "sha256": "520136d37994e52e6517828bc41ade363369ceeb54b2d0810019d4727f06f676",
       "bytes": 23845777
     }
   }
