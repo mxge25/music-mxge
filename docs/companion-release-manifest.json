@@ -1,43 +1,43 @@
 {
   "app": "MXGE Loader",
   "applicationId": "io.github.mxge25.linkaudio",
-  "versionName": "0.8.1-beta.1",
-  "versionCode": 12,
-  "releaseTag": "mxge-loader-v0.8.1-beta.1",
+  "versionName": "0.9.0-beta.1",
+  "versionCode": 13,
+  "releaseTag": "mxge-loader-v0.9.0-beta.1",
   "minSdk": 26,
   "artifacts": [
     {
       "abi": "arm64-v8a",
-      "bytes": 56415801,
-      "sha256": "96bbdedf621a90655af843c1e9da9a879b06dfe1bec38d5d91f3c8982aeebc95",
-      "file": "MXGE-Loader-0.8.1-beta.1-arm64-v8a.apk",
+      "bytes": 56424069,
+      "sha256": "8bbbc0d72190d61edb8f475a65f0e01eaa4b20d72b1585db7128e049fc03913f",
+      "file": "MXGE-Loader-0.9.0-beta.1-arm64-v8a.apk",
       "status": "Signed local experimental build; phone validation pending",
       "payloadMatchesFinalBuild": true
     },
     {
       "abi": "armeabi-v7a",
-      "bytes": 49768005,
-      "sha256": "186e376f3d26585a1c649f2a3347f2212d62300ec40b52d90d8b21c8dac299a8",
-      "file": "MXGE-Loader-0.8.1-beta.1-armeabi-v7a.apk",
+      "bytes": 49776273,
+      "sha256": "ee0332b17fca8a4a58a4a656228a17259c233da506456832fca2adc7fd4f693f",
+      "file": "MXGE-Loader-0.9.0-beta.1-armeabi-v7a.apk",
       "status": "Signed local experimental build; phone validation pending",
       "payloadMatchesFinalBuild": true
     },
     {
       "abi": "universal",
-      "bytes": 99899387,
-      "sha256": "ee2ade92a67f5266ccc78f86e6901167663f6e4fa34c314b726c8cc78860f9f6",
-      "file": "MXGE-Loader-0.8.1-beta.1-universal.apk",
+      "bytes": 99907655,
+      "sha256": "76768448b6dc8c4ff36ba42f2a78129ac3f3082b728f6a791b8af18e68a40493",
+      "file": "MXGE-Loader-0.9.0-beta.1-universal.apk",
       "status": "Signed local experimental build; phone validation pending",
       "payloadMatchesFinalBuild": true
     }
   ],
   "sourceArtifacts": [
     {
-      "file": "MXGE-Loader-0.8.1-beta.1-source.zip",
-      "bytes": 3708919,
-      "sha256": "fa922fd5786889fd62bce83fbcbbb738098dffee73df354ea51aadea36b5c0bd",
-      "entries": 78,
-      "kotlinFiles": 22,
+      "file": "MXGE-Loader-0.9.0-beta.1-source.zip",
+      "bytes": 3716680,
+      "sha256": "d67400245f4725bc8ac2ad3e22b987ceb34bf656bf68439aca016924e4b57dd1",
+      "entries": 81,
+      "kotlinFiles": 23,
       "companionOnlyVerified": true
     }
   ],
