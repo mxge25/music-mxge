@@ -1,25 +1,25 @@
 {
-    "releaseTag":  "mxge-control-v1.0.0",
-    "versionName":  "1.0.0",
-    "versionCode":  3,
+    "releaseTag":  "mxge-control-v1.1.0",
+    "versionName":  "1.1.0",
+    "versionCode":  4,
     "artifacts":  [
                       {
                           "abi":  "arm64-v8a",
-                          "file":  "MXGE-Control-1.0.0-arm64-v8a.apk",
-                          "bytes":  21672130,
-                          "sha256":  "fa4993d19992d8dbf3c16af4c8511361888d785639a168e1c2f487bf48be8180"
+                          "file":  "MXGE-Control-1.1.0-arm64-v8a.apk",
+                          "bytes":  21823682,
+                          "sha256":  "fea237b3ab0f7a5ca916085e45d4ef07824bc8b2498c840c0f98eb28da1979b9"
                       },
                       {
                           "abi":  "armeabi-v7a",
-                          "file":  "MXGE-Control-1.0.0-armeabi-v7a.apk",
-                          "bytes":  19280072,
-                          "sha256":  "f34120fb4fc613a5a157f6c5c69daa0291b9191e80536690584754f73ada6776"
+                          "file":  "MXGE-Control-1.1.0-armeabi-v7a.apk",
+                          "bytes":  19394760,
+                          "sha256":  "862089b408896bdaa1737ced929137800fbde2a960eac507c7eb33e595b455b4"
                       },
                       {
                           "abi":  "windows",
                           "file":  "MXGE-Control-Desktop.exe",
-                          "bytes":  70656,
-                          "sha256":  "afb326f0f7f65bdb66be690e96bc0e0f74d303f798ef730ee2b5b4db0a2366dc"
+                          "bytes":  107520,
+                          "sha256":  "0d874352274ad1be8ab3de48a9c2300fb4a90912aecd24e0df67d152af8092d0"
                       }
                   ]
 }
