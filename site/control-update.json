@@ -1,29 +1,29 @@
 {
-    "versionCode":  4,
-    "versionName":  "1.1.0",
+    "versionCode":  5,
+    "versionName":  "1.1.1",
     "notes":  {
-                  "ar":  "جديد: وضع «الشاشة». شوف شاشة الكمبيوتر على الموبايل وإنت بتتحكم فيها. حدّث برنامج الكمبيوتر كمان.",
-                  "en":  "New: Screen mode. See the computer\u0027s screen on the phone while you control it. Update the computer program too."
+                  "ar":  "وضع «الشاشة» بقى أسرع: المؤشر بيتحرك من غير ما يستنى الصورة، والصورة أنعم. حدّث برنامج الكمبيوتر كمان.",
+                  "en":  "Screen mode is faster: the pointer moves without waiting for the picture, and the picture is smoother. Update the computer program too."
               },
     "apks":  {
                  "arm64-v8a":  {
-                                   "versionCode":  2004,
-                                   "url":  "https://github.com/mxge25/music-mxge/releases/download/mxge-control-v1.1.0/MXGE-Control-1.1.0-arm64-v8a.apk",
-                                   "sha256":  "fea237b3ab0f7a5ca916085e45d4ef07824bc8b2498c840c0f98eb28da1979b9",
+                                   "versionCode":  2005,
+                                   "url":  "https://github.com/mxge25/music-mxge/releases/download/mxge-control-v1.1.1/MXGE-Control-1.1.1-arm64-v8a.apk",
+                                   "sha256":  "138bedeeb04e4cd9da92b67860900540776757ac6d870fa32ed318ecd94411fe",
                                    "bytes":  21823682
                                },
                  "armeabi-v7a":  {
-                                     "versionCode":  1004,
-                                     "url":  "https://github.com/mxge25/music-mxge/releases/download/mxge-control-v1.1.0/MXGE-Control-1.1.0-armeabi-v7a.apk",
-                                     "sha256":  "862089b408896bdaa1737ced929137800fbde2a960eac507c7eb33e595b455b4",
+                                     "versionCode":  1005,
+                                     "url":  "https://github.com/mxge25/music-mxge/releases/download/mxge-control-v1.1.1/MXGE-Control-1.1.1-armeabi-v7a.apk",
+                                     "sha256":  "7693ba196ddba688379ba7ce1c2b54096e68585cce8e6c7bc9c6382476eeddf8",
                                      "bytes":  19394760
                                  }
              },
     "desktop":  {
-                    "version":  "1.1.0",
-                    "url":  "https://github.com/mxge25/music-mxge/releases/download/mxge-control-v1.1.0/MXGE-Control-Desktop.exe",
-                    "sha256":  "0d874352274ad1be8ab3de48a9c2300fb4a90912aecd24e0df67d152af8092d0",
-                    "bytes":  107520,
-                    "signature":  "byWmP2zmWyfB+sXV0lZwo1eLZ5pbMnzVyWg7Bj56Cbm/wCncSOScOw9Y6WdxjliqpODO1ekqIGyvF54tW3bmEKe6gXlIQYodavq8mOMqAZDwq8owWnnQtumrqBAot51WKoeUEnAh1/54sHESTh9jO7nODaTjM8YZXb3Er1bJ/aX2JZijP6AdDzcsFUCweJ+5LenVuz799Hi+bwHrMmXZZ6+xwQwIhTLVPx0lDFPkYoT/hdAcr+uMkYDZl2GMOqcWQKQybekgjXv1KGqLr5V2xVAdm228lTWZ69bMuDFR7ivK+D1arG/DErFUIrw17TdfFsvg2mplZQ6W50HDFx9rMOtXMBZ7JizuhvJ4BvOlO1MwMUH6UmVE+NYa5hjNrMyEW2WpV4y43zf8DbKa02VyeUppzFF5+l7wXXAxsVUDqsrcnQmj7d7EN2ClHYBTSivQeN7WqRSP9CYOjyhLqUJWylJeBYbUXNeGDeAu1gSFkH4+fDjkQvbje/uDK2agKWCaVlhdivnrfTb7r5kke7vsdPM79IQL12WTm9NsbhNM3p5RewEm/OrsHhOfsr7rLGDMgiiF1Ut81F2hW24CyOvzIGCCCY3L9gAgFjr7JrMGGe1bd+kLudSoQQWJ/vehzkRUmdabRaQ2JjVeC4wfYNWf5WM2ungHKwm1fPPO4hhU/B8="
+                    "version":  "1.1.1",
+                    "url":  "https://github.com/mxge25/music-mxge/releases/download/mxge-control-v1.1.1/MXGE-Control-Desktop.exe",
+                    "sha256":  "a6199bd1e9ca8ef5a77fdb7eaef8444637b5ab613bbd434f9bf4af063dc7b429",
+                    "bytes":  112640,
+                    "signature":  "ExjFh9BHv6mT8Dexz4yHH1j2/GxosRnX7WfYOo4lxDPJZUK7tpkK7zIrZQnvljY6xuMbOiwCKMzgFdMgZ5LTGpTAHYR1VVbeVaigvxZ1iEPhny1MVrav1y4fEvIwFB7S0zkjBlJuEoQzEPQwhkE1Q9kB3105DzZWRK4wUgHPFpcQ2SXiAntersuWw5b/oNWIBETWq1HJRc+QrzX3jVSBOwEK8iJ76D+nmsuBmHqPSs8PeoWO0lN+/xAbvYdSMTJpDgjUPryyt/t02/rct+PK01ga3hdgDH6hjHp62jj8FIzHM3Au+lhxGkcHiNs4z5yh16TPgv1aR3eZxkHUYYCwYC/m306/3WFcDYmyaTJhj6u6VOGByY/ThXc45I92j2xEI0eHhSefX2LkT3WPXYvX1OxC4L1gH2Frq5jIlf9Rgx3V7Iw0N74uhcp6cspIqWUaXMkgOHxREHDefcgMQLVM6MIvw/SqwHKrQpYC20bwp0l9vDajpciB/w5+L4av81Lv8KCI9+lQRb9Uzh+33yrW0kFGmQ3N380sZDU9kIerojwJZ7fyiq8yRp5Hl/aFn3GpEpS1g79ciq7YHIOoEdiY0p3mexakDyNlnWvzst7sdAYWskWRDrScPJOZfw0MpyLqv0z64zGx28069UkpuC0OWasavvyUjwg1EuitorlpVjY="
                 }
 }
